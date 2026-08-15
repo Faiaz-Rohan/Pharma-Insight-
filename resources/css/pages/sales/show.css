@@ -1,0 +1,547 @@
+.sale-invoice-page {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Toolbar
+|--------------------------------------------------------------------------
+*/
+
+.sale-invoice-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.sale-invoice-back,
+.sale-invoice-print {
+    min-height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 17px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.sale-invoice-back {
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #475569;
+}
+
+.sale-invoice-back:hover {
+    border-color: #93c5fd;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.sale-invoice-print {
+    border: none;
+    background: #2563eb;
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.20);
+}
+
+.sale-invoice-print:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+/*
+|--------------------------------------------------------------------------
+| Invoice Card
+|--------------------------------------------------------------------------
+*/
+
+.sale-invoice-card {
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.07);
+}
+
+/*
+|--------------------------------------------------------------------------
+| Invoice Header
+|--------------------------------------------------------------------------
+*/
+
+.sale-invoice-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 28px;
+    border-bottom: 1px solid #e2e8f0;
+    background:
+        radial-gradient(
+            circle at right top,
+            rgba(37, 99, 235, 0.14),
+            transparent 38%
+        ),
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #f8fbff
+        );
+}
+
+.sale-invoice-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.sale-invoice-brand-icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #06b6d4
+    );
+    color: #ffffff;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.22);
+}
+
+.sale-invoice-brand h2 {
+    margin: 0;
+    color: #0f172a;
+    font-size: 24px;
+    font-weight: 750;
+}
+
+.sale-invoice-brand p {
+    margin: 5px 0 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.sale-invoice-number {
+    flex-shrink: 0;
+    text-align: right;
+}
+
+.sale-invoice-number small {
+    display: block;
+    margin-bottom: 5px;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.sale-invoice-number h3 {
+    margin: 0;
+    color: #1d4ed8;
+    font-size: 19px;
+    font-weight: 750;
+}
+
+.sale-invoice-number p {
+    margin: 7px 0 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Invoice Body
+|--------------------------------------------------------------------------
+*/
+
+.sale-invoice-body {
+    padding: 28px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Invoice Information Cards
+|--------------------------------------------------------------------------
+*/
+
+.sale-invoice-info-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        4,
+        minmax(0, 1fr)
+    );
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.sale-invoice-info-card {
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #f8fafc;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.sale-invoice-info-card:hover {
+    border-color: #bfdbfe;
+    background: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+.sale-invoice-info-card > span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.sale-invoice-info-card > span i {
+    color: #2563eb;
+    font-size: 14px;
+}
+
+.sale-invoice-info-card strong {
+    display: block;
+    margin-top: 8px;
+    overflow: hidden;
+    color: #0f172a;
+    font-size: 13px;
+    font-weight: 750;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.sale-invoice-info-meta {
+    display: block;
+    margin-top: 5px;
+    overflow: hidden;
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.4;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Product Table
+|--------------------------------------------------------------------------
+*/
+
+.sale-invoice-table-card {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.sale-invoice-table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.sale-invoice-table {
+    width: 100%;
+    min-width: 800px;
+    border-collapse: collapse;
+}
+
+.sale-invoice-table th {
+    padding: 13px;
+    background: #2446b8;
+    color: #ffffff;
+    text-align: center;
+    white-space: nowrap;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.sale-invoice-table td {
+    padding: 13px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 12px;
+}
+
+.sale-invoice-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.sale-invoice-table tbody tr {
+    transition:
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.sale-invoice-table tbody tr:hover {
+    background: #f8fafc;
+    box-shadow: inset 3px 0 0 #3b82f6;
+}
+
+.sale-invoice-product {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.sale-invoice-empty {
+    padding: 30px !important;
+    color: #64748b !important;
+    text-align: center !important;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Invoice Summary
+|--------------------------------------------------------------------------
+*/
+
+.sale-invoice-summary-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+}
+
+.sale-invoice-summary {
+    width: 100%;
+    max-width: 380px;
+    padding: 18px;
+    border: 1px solid #dbe4f0;
+    border-radius: 14px;
+    background: #f8fafc;
+}
+
+.sale-invoice-summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e2e8f0;
+    color: #475569;
+    font-size: 13px;
+}
+
+.sale-invoice-summary-row:last-child {
+    border-bottom: none;
+}
+
+.sale-invoice-summary-row strong {
+    color: #0f172a;
+}
+
+.sale-invoice-grand-total {
+    margin-top: 4px;
+    padding-top: 15px;
+    color: #1d4ed8;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.sale-invoice-grand-total strong {
+    color: #16a34a;
+    font-size: 19px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Payment Status
+|--------------------------------------------------------------------------
+*/
+
+.sale-invoice-status {
+    min-width: 88px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.sale-invoice-status-paid {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.sale-invoice-status-pending {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.sale-invoice-status-partial {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Responsive
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 1150px) {
+    .sale-invoice-info-grid {
+        grid-template-columns: repeat(
+            2,
+            minmax(0, 1fr)
+        );
+    }
+}
+
+@media (max-width: 800px) {
+    .sale-invoice-header {
+        flex-direction: column;
+    }
+
+    .sale-invoice-number {
+        text-align: left;
+    }
+
+    .sale-invoice-body,
+    .sale-invoice-header {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 650px) {
+    .sale-invoice-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sale-invoice-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .sale-invoice-back,
+    .sale-invoice-print {
+        width: 100%;
+    }
+
+    .sale-invoice-brand h2 {
+        font-size: 20px;
+    }
+
+    .sale-invoice-number h3 {
+        font-size: 16px;
+    }
+
+    .sale-invoice-summary {
+        max-width: 100%;
+    }
+}
+
+/*
+|--------------------------------------------------------------------------
+| Print
+|--------------------------------------------------------------------------
+*/
+
+@media print {
+    @page {
+        margin: 12mm;
+    }
+
+    body {
+        background: #ffffff !important;
+    }
+
+    .sidebar,
+    .topbar,
+    .sale-invoice-toolbar {
+        display: none !important;
+    }
+
+    .pharma-app-area {
+        margin-left: 0 !important;
+        padding-top: 0 !important;
+    }
+
+    .pharma-page-content {
+        padding: 0 !important;
+        background: #ffffff !important;
+    }
+
+    .sale-invoice-card {
+        border: none;
+        box-shadow: none;
+    }
+
+    .sale-invoice-header {
+        padding: 18px;
+    }
+
+    .sale-invoice-body {
+        padding: 18px;
+    }
+
+    .sale-invoice-info-grid {
+        grid-template-columns: repeat(
+            4,
+            minmax(0, 1fr)
+        );
+        gap: 8px;
+    }
+
+    .sale-invoice-info-card {
+        padding: 11px;
+        break-inside: avoid;
+    }
+
+    .sale-invoice-info-card:hover {
+        border-color: #e2e8f0;
+        transform: none;
+        box-shadow: none;
+    }
+
+    .sale-invoice-table-wrapper {
+        overflow: visible;
+    }
+
+    .sale-invoice-table {
+        min-width: 0;
+    }
+
+    .sale-invoice-table tbody tr:hover {
+        background: transparent;
+        box-shadow: none;
+    }
+
+    .sale-invoice-summary-wrapper {
+        break-inside: avoid;
+    }
+}

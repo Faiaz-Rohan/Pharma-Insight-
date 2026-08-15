@@ -1,0 +1,300 @@
+/*
+|--------------------------------------------------------------------------
+| Reusable Compact Filter Bar
+|--------------------------------------------------------------------------
+*/
+
+.app-filter-bar {
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 10px 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+/*
+|--------------------------------------------------------------------------
+| Main Row
+|--------------------------------------------------------------------------
+*/
+
+.app-filter-bar__form {
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    flex-wrap: nowrap;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Filter Title
+|--------------------------------------------------------------------------
+*/
+
+.app-filter-bar__title {
+    width: 90px;
+    min-width: 90px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding-bottom: 1px;
+    color: #334155;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.app-filter-bar__title i {
+    color: #2563eb;
+    font-size: 15px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Filter Fields
+|--------------------------------------------------------------------------
+*/
+
+.app-filter-field {
+    min-width: 0;
+    flex: 1 1 115px;
+}
+
+.app-filter-field--wide {
+    min-width: 210px;
+    flex: 1.8 1 250px;
+}
+
+.app-filter-field--medium {
+    min-width: 120px;
+    flex: 1 1 135px;
+}
+
+.app-filter-field--compact {
+    min-width: 66px;
+    max-width: 78px;
+    flex: 0 0 72px;
+}
+
+.app-filter-field label {
+    display: block;
+    margin: 0 0 4px 2px;
+    color: #64748b;
+    font-size: 8px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Input Wrapper
+|--------------------------------------------------------------------------
+*/
+
+.app-filter-control-wrapper {
+    position: relative;
+}
+
+.app-filter-control-wrapper > i {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    z-index: 1;
+    color: #94a3b8;
+    font-size: 12px;
+    pointer-events: none;
+    transform: translateY(-50%);
+}
+
+/*
+|--------------------------------------------------------------------------
+| Input and Select Controls
+|--------------------------------------------------------------------------
+*/
+
+.app-filter-control {
+    width: 100%;
+    min-width: 0;
+    height: 36px;
+    padding: 0 9px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #0f172a;
+    font-family: inherit;
+    font-size: 10px;
+    outline: none;
+    transition:
+        border-color 0.18s ease,
+        box-shadow 0.18s ease,
+        background 0.18s ease;
+}
+
+.app-filter-control.has-icon {
+    padding-left: 31px;
+}
+
+.app-filter-control:hover {
+    border-color: #94a3b8;
+}
+
+.app-filter-control:focus {
+    border-color: #60a5fa;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.app-filter-control::placeholder {
+    color: #94a3b8;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Action Buttons
+|--------------------------------------------------------------------------
+*/
+
+.app-filter-bar__actions {
+    height: 36px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex: 0 0 auto;
+}
+
+.app-filter-apply,
+.app-filter-reset {
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border-radius: 9px;
+    font-size: 10px;
+    font-weight: 750;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.18s ease;
+}
+
+.app-filter-apply {
+    padding: 0 12px;
+    border: none;
+    background: #2563eb;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.16);
+}
+
+.app-filter-apply:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.app-filter-reset {
+    width: 36px;
+    flex-shrink: 0;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #64748b;
+}
+
+.app-filter-reset:hover {
+    border-color: #bfdbfe;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Medium Screens
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 1150px) {
+    .app-filter-bar__form {
+        display: grid;
+        grid-template-columns:
+            minmax(220px, 1.6fr)
+            repeat(3, minmax(120px, 1fr))
+            auto;
+        gap: 9px;
+    }
+
+    .app-filter-bar__title {
+        display: none;
+    }
+
+    .app-filter-field,
+    .app-filter-field--wide,
+    .app-filter-field--medium,
+    .app-filter-field--compact {
+        width: auto;
+        min-width: 0;
+        max-width: none;
+    }
+
+    .app-filter-bar__actions {
+        align-self: end;
+    }
+}
+
+/*
+|--------------------------------------------------------------------------
+| Tablet
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 850px) {
+    .app-filter-bar__form {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .app-filter-field--wide {
+        grid-column: 1 / -1;
+    }
+
+    .app-filter-bar__actions {
+        width: 100%;
+    }
+
+    .app-filter-apply {
+        flex: 1;
+    }
+}
+
+/*
+|--------------------------------------------------------------------------
+| Mobile
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 560px) {
+    .app-filter-bar {
+        padding: 11px;
+    }
+
+    .app-filter-bar__form {
+        grid-template-columns: 1fr;
+    }
+
+    .app-filter-field--wide {
+        grid-column: auto;
+    }
+
+    .app-filter-bar__actions {
+        width: 100%;
+    }
+
+    .app-filter-apply {
+        flex: 1;
+    }
+}

@@ -1,0 +1,353 @@
+.sale-edit-page {
+    width: 100%;
+}
+
+.sale-edit-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 18px;
+    padding: 22px 24px;
+    border: 1px solid #dbe4f0;
+    border-radius: 17px;
+    background:
+        radial-gradient(
+            circle at right top,
+            rgba(37, 99, 235, 0.14),
+            transparent 35%
+        ),
+        #ffffff;
+}
+
+.sale-edit-toolbar h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    color: #0f172a;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.sale-edit-toolbar h1 i {
+    color: #2563eb;
+}
+
+.sale-edit-toolbar p {
+    margin: 6px 0 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.sale-edit-toolbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.sale-edit-view-button,
+.sale-edit-back-button {
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 0 14px;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.sale-edit-view-button {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.sale-edit-back-button {
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #475569;
+}
+
+.sale-edit-error-box {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 17px;
+    padding: 15px;
+    border: 1px solid #fecaca;
+    border-radius: 12px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 11px;
+}
+
+.sale-edit-error-box ul {
+    margin: 7px 0 0;
+    padding-left: 18px;
+}
+
+.sale-edit-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        2,
+        minmax(0, 1fr)
+    );
+    gap: 17px;
+}
+
+.sale-edit-card {
+    padding: 21px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+}
+
+.sale-edit-card-header {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 20px;
+}
+
+.sale-edit-card-icon {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: #dbeafe;
+    color: #2563eb;
+    font-size: 17px;
+}
+
+.sale-edit-card-icon.payment {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.sale-edit-card-icon.products {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.sale-edit-card-header h2 {
+    margin: 0;
+    color: #0f172a;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.sale-edit-card-header p {
+    margin: 4px 0 0;
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.sale-edit-fields {
+    display: grid;
+    grid-template-columns: repeat(
+        2,
+        minmax(0, 1fr)
+    );
+    gap: 15px;
+}
+
+.sale-edit-field-full {
+    grid-column: 1 / -1;
+}
+
+.sale-edit-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #334155;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+.sale-edit-control {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 11px;
+    outline: none;
+    transition: 0.18s ease;
+}
+
+.sale-edit-control:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.sale-edit-control:disabled,
+.sale-edit-readonly {
+    background: #f1f5f9;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+.sale-edit-grand-total {
+    border-color: #86efac;
+    background: #f0fdf4;
+    color: #15803d;
+    font-weight: 800;
+}
+
+.sale-edit-due {
+    border-color: #fdba74;
+    background: #fff7ed;
+    color: #c2410c;
+    font-weight: 800;
+}
+
+.sale-edit-status {
+    text-align: center;
+    font-weight: 800;
+}
+
+.sale-edit-status.is-paid {
+    border-color: #86efac;
+    background: #f0fdf4;
+    color: #15803d;
+}
+
+.sale-edit-status.is-partial {
+    border-color: #93c5fd;
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.sale-edit-status.is-pending {
+    border-color: #fcd34d;
+    background: #fffbeb;
+    color: #b45309;
+}
+
+.sale-edit-products-card {
+    margin-top: 17px;
+}
+
+.sale-edit-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.sale-edit-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+}
+
+.sale-edit-table th {
+    padding: 12px;
+    background: #2446b8;
+    color: #ffffff;
+    font-size: 10px;
+    text-align: center;
+}
+
+.sale-edit-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 11px;
+    text-align: center;
+}
+
+.sale-edit-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.sale-edit-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.sale-edit-save,
+.sale-edit-cancel {
+    min-height: 43px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 0 19px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.sale-edit-save {
+    border: none;
+    background: #2563eb;
+    color: #ffffff;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(37, 99, 235, 0.20);
+}
+
+.sale-edit-save:hover {
+    background: #1d4ed8;
+}
+
+.sale-edit-save:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.sale-edit-cancel {
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #475569;
+}
+
+@media (max-width: 1000px) {
+    .sale-edit-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .sale-edit-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .sale-edit-toolbar-actions {
+        width: 100%;
+    }
+
+    .sale-edit-view-button,
+    .sale-edit-back-button {
+        flex: 1;
+    }
+
+    .sale-edit-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .sale-edit-field-full {
+        grid-column: auto;
+    }
+
+    .sale-edit-actions {
+        align-items: stretch;
+        flex-direction: column-reverse;
+    }
+
+    .sale-edit-save,
+    .sale-edit-cancel {
+        width: 100%;
+    }
+}

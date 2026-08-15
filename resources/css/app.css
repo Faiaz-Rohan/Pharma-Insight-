@@ -1,0 +1,14 @@
+@import './pages/inventory/index.css';
+@import './pages/sales/edit.css';
+@import './components/filter-bar.css';
+@import './pages/sales/index.css';
+@import './pages/sales/show.css';
+@import './pages/sales/create.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+@import './store-banners.css';
+@import './pages/products/index.css';
+@import './pages/products/edit.css';
+@import './pages/products/create.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
